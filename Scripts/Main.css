@@ -12,3 +12,11 @@
     user-select: none;
     pointer-events: none;
 }
+
+html, a, p {
+    cursor: none !important;
+}
+html {
+    min-width: 100vw;
+    min-height: 100vh;
+}
